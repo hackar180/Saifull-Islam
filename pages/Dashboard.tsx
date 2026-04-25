@@ -183,8 +183,8 @@ const Dashboard: React.FC = () => {
                 <i className="fas fa-microchip animate-pulse"></i>
              </div>
              <div className="space-y-2">
-                <h1 className="text-3xl font-black text-white italic uppercase tracking-tighter">SAIFUL FLEET <span className="text-blue-500">HUB</span></h1>
-                <p className="text-[10px] text-gray-500 font-bold uppercase tracking-[0.3em]">Filling Group | Enterprise Management</p>
+                <h1 className="text-3xl font-black text-white italic uppercase tracking-tighter">RIYADH <span className="text-blue-500">EXPLOIT</span> HUB</h1>
+                <p className="text-[10px] text-gray-500 font-bold uppercase tracking-[0.3em]">Saiful Islam | Saudi Remote Ops</p>
              </div>
              <button onClick={handleInitialize} className="px-12 py-5 bg-blue-600 hover:bg-blue-500 text-white rounded-3xl font-black text-sm uppercase tracking-widest shadow-2xl transition-all active:scale-95">Enter Dashboard</button>
              <p className="text-[10px] text-gray-600 italic">অপারেশনাল ড্যাশবোর্ড চালু করতে উপরের বাটনে ক্লিক করুন।</p>
@@ -255,7 +255,7 @@ const Dashboard: React.FC = () => {
       <header className="flex flex-wrap flex-col md:flex-row md:items-center justify-between gap-6 pt-4">
         <div>
           <h1 className="text-4xl md:text-5xl font-black text-white italic tracking-tighter uppercase leading-none">SAIFUL <span className="text-blue-500">ISLAM</span></h1>
-          <p className="text-blue-400 text-[10px] font-black uppercase tracking-[0.3em] mt-2">Active Fleet Orchestration</p>
+          <p className="text-blue-400 text-[10px] font-black uppercase tracking-[0.3em] mt-2">Remote Hacking Ops | Riyadh Station</p>
         </div>
         <div className="flex flex-wrap gap-3">
           <button onClick={handleNearbyScan} disabled={scanning} className={`px-6 py-4 rounded-2xl text-[11px] font-black uppercase tracking-widest border transition-all ${scanning ? 'bg-orange-600 text-white animate-pulse shadow-orange-600/40' : 'bg-gray-800 text-gray-300 border-gray-700 hover:bg-gray-700'}`}>

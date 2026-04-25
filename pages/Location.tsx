@@ -57,10 +57,21 @@ const Location: React.FC = () => {
             </button>
           </div>
 
-          <div className="absolute bottom-6 left-6 p-4 glass rounded-2xl border border-blue-500/20 max-w-xs">
-            <p className="text-xs font-bold text-blue-400 mb-1">CURRENT SELECTION</p>
-            <h3 className="text-white font-bold">{current.location.address}</h3>
+          <div className="absolute bottom-6 left-6 p-4 glass rounded-2xl border border-blue-500/20 max-w-xs transition-all">
+            <p className="text-xs font-bold text-blue-400 mb-1 uppercase tracking-tighter">CURRENT TELEMETRY</p>
+            <h3 className="text-white font-black italic">{current.location.address}</h3>
             <p className="text-[10px] text-gray-500 mono mt-1">LAT: {current.location.lat} | LNG: {current.location.lng}</p>
+            {current.location.address.includes('Riyadh') && (
+              <a 
+                href="https://www.google.com/maps?q=Riyadh&hl=en" 
+                target="_blank" 
+                rel="noreferrer"
+                className="mt-4 flex items-center justify-center gap-2 w-full py-2 bg-blue-600 hover:bg-blue-500 text-white rounded-xl text-[10px] font-black uppercase transition-all shadow-lg shadow-blue-600/20"
+              >
+                <i className="fas fa-map-location-dot"></i>
+                Open Riyadh Maps
+              </a>
+            )}
           </div>
         </div>
 
