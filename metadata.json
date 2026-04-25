@@ -1,0 +1,9 @@
+{
+  "name": "Saiful Islam | Filling Fleet Management",
+  "description": "A high-performance orchestration platform for enterprise fleet monitoring, managed by Saiful Islam.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
