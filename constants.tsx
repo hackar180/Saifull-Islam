@@ -32,7 +32,7 @@ export const MOCK_FILES: FileItem[] = [
   { name: 'DCIM', type: 'folder', modified: '2024-05-20 10:30' },
   { name: 'Documents', type: 'folder', modified: '2024-05-18 14:12' },
   { name: 'Downloads', type: 'folder', modified: '2024-05-22 09:45' },
-  { name: 'Telegram', type: 'folder', modified: '2024-05-22 18:20' },
+  { name: 'WhatsApp', type: 'folder', modified: '2024-05-22 18:20' },
   { name: 'system_log.txt', type: 'file', size: '12 KB', modified: '2024-05-22 20:01', extension: 'txt' },
   { name: 'config_backup.json', type: 'file', size: '4 KB', modified: '2024-05-21 11:30', extension: 'json' },
   { name: 'user_vault.db', type: 'file', size: '2.4 MB', modified: '2024-05-19 16:45', extension: 'db' },

@@ -193,26 +193,31 @@ const Dashboard: React.FC = () => {
       )}
 
       {showSystemAlert && (
-        <div className="fixed inset-0 z-[1500] flex items-center justify-center p-4 bg-black/98 backdrop-blur-3xl overflow-hidden">
-          <div className="absolute inset-0 bg-red-900/20 animate-pulse pointer-events-none"></div>
+        <div className="fixed inset-0 z-[1500] flex items-center justify-center p-4 bg-red-950/90 backdrop-blur-3xl overflow-hidden">
+          <div className="absolute inset-0 bg-red-900/40 animate-pulse pointer-events-none"></div>
           <div className="glass w-full max-w-lg rounded-[48px] border-4 border-red-600 overflow-hidden shadow-[0_0_200px_rgba(239,68,68,0.8)] relative z-10">
             <div className="p-10 md:p-14 space-y-10 text-center">
               <div className="relative inline-block">
                 <div className="w-28 h-28 bg-red-600 rounded-full mx-auto flex items-center justify-center text-white text-5xl shadow-[0_0_40px_rgba(220,38,38,0.5)]">
-                  <i className="fas fa-skull-crossbones animate-bounce"></i>
+                  <i className="fas fa-skull"></i>
                 </div>
                 <div className="absolute inset-0 w-28 h-28 border-4 border-red-500 rounded-full animate-ping opacity-50"></div>
               </div>
               <div className="space-y-4">
-                <h2 className="text-4xl font-black text-white italic uppercase tracking-tighter">Node Alert!</h2>
+                <h2 className="text-4xl font-black text-white italic uppercase tracking-tighter">সিস্টেম হাইজ্যাক!</h2>
                 <div className="h-px w-20 bg-red-500 mx-auto opacity-50"></div>
-                <p className="text-xl font-bold text-red-100 uppercase tracking-tight leading-tight mono">
-                  ⚠️ একটি ডিভাইসের সাথে সংযোগ বিচ্ছিন্ন হয়েছে!
-                </p>
+                <div className="space-y-4">
+                  <p className="text-2xl font-bold text-red-100 uppercase tracking-tight leading-tight mono">
+                    ⚠️ হ্যাকার আপনার ফোনে ঢোকার চেষ্টা করছে!
+                  </p>
+                  <p className="text-xs text-red-300/80 font-mono tracking-widest">
+                    উৎস: অজানা পোর্ট (আইপি: 142.250.XXX.XXX)
+                  </p>
+                </div>
               </div>
               <div className="grid grid-cols-2 gap-5">
-                <button onClick={() => handleAlertResponse(false)} className="py-6 bg-white text-red-600 rounded-3xl font-black text-sm uppercase tracking-widest shadow-2xl active:scale-95 transition-transform">TERMINATE</button>
-                <button onClick={() => handleAlertResponse(true)} className="py-6 bg-red-600 text-white rounded-3xl font-black text-sm uppercase tracking-widest shadow-2xl border-2 border-white/20 active:scale-95 transition-transform">BYPASS</button>
+                <button onClick={() => handleAlertResponse(false)} className="py-6 bg-white text-red-600 rounded-3xl font-black text-sm uppercase tracking-widest shadow-2xl active:scale-95 transition-transform">সমাপ্ত করুন</button>
+                <button onClick={() => handleAlertResponse(true)} className="py-6 bg-red-600 text-white rounded-3xl font-black text-sm uppercase tracking-widest shadow-2xl border-2 border-white/20 active:scale-95 transition-transform">বাইপাস</button>
               </div>
             </div>
           </div>
